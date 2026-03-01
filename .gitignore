@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pcap
+*.pcapng
+*.cap
+*.log
+.env
+venv/
+.DS_Store
+
