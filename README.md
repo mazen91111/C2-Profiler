@@ -114,7 +114,7 @@ python c2_profiler.py -f suspicious_traffic.pcap --top-n 3
 
 ## 👤 Author
 
-**Mazen Obed** — [@mazen91111](https://github.com/mazen91111)  
+**Mazen** — [@mazen91111](https://github.com/mazen91111)  
 *Threat Intelligence | Network Forensics | Red Team Detection*
 
 ---
